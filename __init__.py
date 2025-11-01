@@ -26,6 +26,16 @@ version = "0.0.1"
 icon = "📊"
 name = "Prometheus"
 
+# Required intents
+# ----------------
+
+required_intents = [
+    "presences",
+    "members",
+    "message_content"
+]
+
+
 
 # Setup
 # -----
